@@ -153,6 +153,6 @@ async function fastifyFetch (fastify, options) {
 }
 
 module.exports = fp(fastifyFetch, {
-  fastify: '>=5.0.0',
+  fastify: '5.x',
   name: '@fastify/fetch'
 })
