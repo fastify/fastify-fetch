@@ -46,6 +46,6 @@
     "borp": "^1.0.0",
     "fastify": "^5.0.0",
     "neostandard": "^0.13.0",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   }
 }
